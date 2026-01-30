@@ -20,9 +20,6 @@
 *.bak
 *.backup
 
-
-
-###*~			#####################################
 .DS_Store  # MacOS 系统隐藏文件
 Thumbs.db  # Windows 系统缩略图缓存
 
@@ -34,6 +31,7 @@ logs/
 # Keil MDK 专用忽略规则（支持V4/V5版本）
 # ==============================================================================
 # Keil 项目/配置文件（IDE自动生成，包含本地/个性化配置）
+
 *.uvproject    # Keil V4 项目文件
 *.uvprojx      # Keil V5 项目文件（可选：若团队统一IDE版本，可删除此行不忽略）
 *.uvopt        # Keil V4 配置文件（包含调试、窗口布局等）
@@ -67,6 +65,7 @@ dep/           # 依赖文件目录
 # CubeIDE 项目/配置文件（IDE自动生成，Eclipse衍生配置）
 .project       # CubeIDE 项目描述文件（包含项目类型、依赖等，可选忽略）
 .cproject      # CubeIDE 编译配置文件（包含编译器选项、路径等，必忽略）
+.vscode
 .launch        # CubeIDE 调试配置文件（本地调试器、断点等，强烈不建议提交）
 *.pydevproject
 *.apt_generated
