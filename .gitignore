@@ -63,10 +63,15 @@ dep/           # 依赖文件目录
 # STM32CubeIDE 专用忽略规则（基于Eclipse，兼容GCC/ARM Compiler）
 # ==============================================================================
 # CubeIDE 项目/配置文件（IDE自动生成，Eclipse衍生配置）
-#.project       # CubeIDE 项目描述文件（包含项目类型、依赖等，可选忽略）
-#.cproject      # CubeIDE 编译配置文件（包含编译器选项、路径等，必忽略）
+
+.project       # CubeIDE 项目描述文件（包含项目类型、依赖等，可选忽略）
+
+.cproject      # CubeIDE 编译配置文件（包含编译器选项、路径等，必忽略）
+
 .vscode
+
 #.launch        # CubeIDE 调试配置文件（本地调试器、断点等，强烈不建议提交）
+
 *.pydevproject
 *.apt_generated
 
@@ -99,9 +104,3 @@ cdt-build.info
 # Makefile      # 若使用Makefile构建，核心构建脚本
 # README.md     # 项目说明文档
 
-.project 
-
-.cproject
-
-
-.launch 
