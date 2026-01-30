@@ -82,7 +82,7 @@ dep/           # 依赖文件目录
 .cdt-settings/
 
 # CubeIDE 编译目录（自动生成，可重建）
-#Debug/         # 调试模式编译目录（默认）
+Debug/         # 调试模式编译目录（默认）
 Release/       # 发布模式编译目录（默认）
 target/        # 部分项目自定义编译目录
 
@@ -110,4 +110,3 @@ cdt-build.info
 
 
 
-Debug/ 
