@@ -19,7 +19,10 @@
 *.temp
 *.bak
 *.backup
-*~
+
+
+
+###*~			#####################################
 .DS_Store  # MacOS 系统隐藏文件
 Thumbs.db  # Windows 系统缩略图缓存
 
